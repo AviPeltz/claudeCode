@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-4-20250514",
+  "maxTokens": 8096,
+  "shell": {
+    "allowedCommands": ["node", "echo", "ls", "pwd", "cat", "grep", "find", "wc", "head", "tail"],
+    "timeout": 30000
+  },
+  "executor": {
+    "maxIterations": 5,
+    "maxTaskRetries": 2
+  }
+}
+
