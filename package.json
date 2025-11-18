@@ -1,15 +1,21 @@
 {
-  "name": "claude-code-clone",
+  "name": "superset",
   "version": "0.1.0",
-  "description": "A Claude Code clone built with TypeScript, React, and Ink",
+  "description": "A multi-agent CLI tool with TUI dashboard",
   "type": "module",
   "bin": {
-    "claude-clone": "./dist/index.js"
+    "superset": "./dist/cli.js"
   },
   "scripts": {
     "build": "tsc",
-    "dev": "tsx src/index.tsx",
-    "start": "node dist/index.js"
+    "dev": "tsx src/cli.tsx",
+    "dev:interactive": "tsx src/index.tsx",
+    "start": "node dist/cli.js",
+    "agent:create": "tsx src/cli.tsx agent create",
+    "agent:list": "tsx src/cli.tsx agent list",
+    "dashboard": "tsx src/cli.tsx dashboard",
+    "link": "npm run build && npm link",
+    "unlink": "npm unlink -g superset"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.32.1",
@@ -17,6 +23,7 @@
     "dotenv": "^17.2.3",
     "ink": "^4.4.1",
     "ink-text-input": "^5.0.1",
+    "nanoid": "^5.1.6",
     "react": "^18.2.0",
     "zustand": "^4.5.0"
   },
